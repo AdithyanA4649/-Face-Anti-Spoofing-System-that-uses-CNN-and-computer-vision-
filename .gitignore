@@ -1,0 +1,15 @@
+# Python virtual environment and bytecode caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local backups and runtime uploads
+Backups/
+WebApp/Uploads/
+
+# Large raw dataset media (~1.38 GB); keep dataset metadata only
+Dataset/*
+!Dataset/README.md
+!Dataset/anti-spoofing.csv
